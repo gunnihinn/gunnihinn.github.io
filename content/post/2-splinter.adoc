@@ -1,5 +1,5 @@
 ---
-title: #2 :: Splinter
+title: "#2 :: Splinter"
 date: 2009-01-29T08:11:59
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

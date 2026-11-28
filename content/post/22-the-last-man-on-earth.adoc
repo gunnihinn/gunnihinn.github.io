@@ -1,5 +1,5 @@
 ---
-title: #22 :: The Last Man on Earth
+title: "#22 :: The Last Man on Earth"
 date: 2009-09-24T20:11:15
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

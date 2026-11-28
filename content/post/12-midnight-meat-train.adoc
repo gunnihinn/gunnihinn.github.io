@@ -1,5 +1,5 @@
 ---
-title: #12 :: Midnight Meat Train
+title: "#12 :: Midnight Meat Train"
 date: 2009-04-09T11:36:07
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

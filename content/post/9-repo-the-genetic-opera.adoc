@@ -1,5 +1,5 @@
 ---
-title: #9 :: Repo! The Genetic Opera
+title: "#9 :: Repo! The Genetic Opera"
 date: 2009-03-19T10:12:35
 draft: false
 tags: ["Ár hinna lifandi dauðu"]
@@ -42,6 +42,6 @@ Eitthvað kiknaði innra með mér við að horfa á _Repo! The Genetic Opera_. 
 
 * Hér stóð áður milta. Ég vil þakka Arnari, sérlegum anatómíusérfræðingi og innviðakrukkara Árs hinna lifandi dauðu, fyrir að benda mér á að fólk getur lifað án þess að hafa milta.
 
-Í næstu viku artífartast Frakkar gegnum fimm teiknaðar hryllingsstuttmyndir í <a href="http://en.wikipedia.org/wiki/Fear(s)_of_the_Dark">_Fear(s) of the Dark_</a>. 
+Í næstu viku artífartast Frakkar gegnum fimm teiknaðar hryllingsstuttmyndir í <a href="http://en.wikipedia.org/wiki/Fear(s)_of_the_Dark">_Fear(s) of the Dark_</a>.
 
 <p align="center">[youtube=http://www.youtube.com/watch?v=T1SbeoOLOUM&amp;hl=fr&amp;fs=1]</p>

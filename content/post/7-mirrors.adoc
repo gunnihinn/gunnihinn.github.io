@@ -1,5 +1,5 @@
 ---
-title: #7 :: Mirrors
+title: "#7 :: Mirrors"
 date: 2009-03-05T08:38:32
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

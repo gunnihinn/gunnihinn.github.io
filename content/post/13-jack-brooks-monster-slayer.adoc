@@ -1,5 +1,5 @@
 ---
-title: #13 :: Jack Brooks: Monster Slayer
+title: "#13 :: Jack Brooks: Monster Slayer"
 date: 2009-04-16T17:07:58
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

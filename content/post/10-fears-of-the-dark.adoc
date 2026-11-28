@@ -1,5 +1,5 @@
 ---
-title: #10 :: Fear(s) of the Dark
+title: "#10 :: Fear(s) of the Dark"
 date: 2009-03-26T09:22:33
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

@@ -1,5 +1,5 @@
 ---
-title: #15 :: Eden Lake
+title: "#15 :: Eden Lake"
 date: 2009-05-01T09:04:46
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

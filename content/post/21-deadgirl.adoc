@@ -1,5 +1,5 @@
 ---
-title: #21 :: Deadgirl
+title: "#21 :: Deadgirl"
 date: 2009-09-17T13:40:53
 draft: false
 tags: ["Ár hinna lifandi dauðu"]

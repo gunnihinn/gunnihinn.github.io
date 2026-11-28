@@ -1,5 +1,5 @@
 ---
-title: #4 :: Frontier(s)
+title: "#4 :: Frontier(s)"
 date: 2009-02-12T08:45:50
 draft: false
 tags: ["Ár hinna lifandi dauðu"]
