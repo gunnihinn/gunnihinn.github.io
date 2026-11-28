@@ -5,7 +5,7 @@ draft: false
 ---
 
 
-= What's going on?
+== What's going on?
 
 The use of AI in mathematics began modestly. Between 2021 and 2025, Google, Facebook, and Math Inc. released a handful of results. Some were computer formalizations of known results, fewer are new incremental improvements. For example, one was a more efficient algorithm to multiply \( 4 \times 4 \) matrices that used fewer arithmetic operations than earlier ones. The results were elementary and not very deep. In February 2026, Google brute forced some Erdős problems and found new solutions to four of them. Paul Erdős was a Hungarian mathematician who posed several hundred problems in elementary number theory and combinatorics. They have inspired work in those fields and serve as a milestone for testing the power of new techniques, but are a niche topic. The general mood at the time can be described by a headline from The Register that read "AI models suck slightly less at math than they did last year". Google coped by solving nine more Erdős problems in May 2026.
 
@@ -15,7 +15,7 @@ On September 8, Anthropic claimed to have found a solution to the Navier-Stokes 
 
 This is just a sample of the results that have been coming out. It isn't close to everything! In Accelerando, science fiction author Charlie Stross describes what it is like to live through exponentially accelerating technological change. Mathematicians don't have to read anything to understand what that feels like. The arXiv is a server where people upload their preprints. It has seen exponential growth in uploads since AI models became publicly available, and in particular over the last year and a half.
 
-= Proof assistants
+== Proof assistants
 
 On September 30 2017, Russian Fields medalist Vladimir Voevodsky died at his home. He was 51 years old, and dying was the second-worst thing to happen to him. In 1999 he discovered a mistake in one of his groundbreaking papers while lecturing at the Institute for Advanced Study in Princeton. He spent the next seven years fixing his error and salvaging his impressive results. Embarrassed and frightened of further mistakes, he vowed vengeance on human fallibility.
 
@@ -23,7 +23,7 @@ Voevodsky joined a group of mathematicians and computer scientists who were work
 
 In 2017, British mathematician Kevin Buzzard launched the Xena project. Its goal was to formalize all the mathematics taught to undergraduate students in a language called Lean. Buzzard and his collaborators used modern software approaches like Github and its pull requests to collaborate on results, and organized in a large online chat room. Their mathlib project has been wildly successful. It is one of the largest collaborative projects ever undertaken in mathematics, with hundreds of code contributors, and thousands of people who help organize formalization strategies. Fields medalist Peter Scholze led a community effort in 2022 to use mathlib to formalize his very new results on liquid tensor products, some of which he had doubts about, showing that formalization could be useful in "real time" for ongoing research problems.
 
-= The world's reward
+== The world's reward
 
 Back in the present, the reactions of mathematicians to the AI results have changed over time. Terence Tao, a child prodigy and Fields medalist, worked with Google and OpenAI on many of their initial results. He was enthusiastic about their work on the Erdős problems and thought we were seeing a shift in how mathematics would be done. He does seem to have been right about that.
 
@@ -40,7 +40,7 @@ Another concern is the amount of resources needed to produce these results. Anth
 What the community objects to the most is the lack of effort from the AI companies to explain their results, in a major breach of academic tradition. Solutions to major open conjectures are announced by tweet, with links to PDFs of hundreds of pages of unedited slop. Sometimes they come with hundreds of thousands or millions of lines of Lean code, that also has to be checked to see if it actually proves what it claims to. None of this work is done by the AI companies. Some people have tried to extract understanding from their results, but that is work that Anthropic and OpenAI are fundamentally not interested in doing.
 
 
-= What are we doing here?
+== What are we doing here?
 
 In 1994, geometer William Thurston wrote "On proof and progress in mathematics". There he argues that what mathematicians are trying to do is to find ways for people to understand and think about mathematics. Brute force alone does not produce the understanding we are looking for. Having a computer produce a list of primes does not do much for our understanding of them, we have to analyze the list if we are to hope to get anywhere. Likewise having an oracle that can tell us whether a given result is true or not isn't all that helpful for our understanding of the result. We must know why it is true.
 
@@ -49,7 +49,7 @@ Taking a step back, we can also ask why this amazing progress is happening in ma
 There is a technique in AI research that predates the current bubble called adversarial search. It treats solving a problem as playing a game. To be able to do that, there have to be clear goals to achieve and clear indicators for progress, success and failure. Over the past decade, people have collaborated to build a common library of formalized mathematics in mathlib. That library and the Lean checker are almost custom-built to enable adversarial search for proofs and results in mathematics. Squishy human concerns like climate change or inequality or oppression have no clear reward functions, so Anthropic and OpenAI do not concern themselves with them.
 
 
-= Here come the tanks
+== Here come the tanks
 
 In a lecture at the Isaac Newton institute for mathematics on March 31 this year, Kevin Buzzard sketched a possible vision for what math could look like in the future by having AI build on top of mathlib. He quoted number theorist Michael Harris' reaction to his ideas:
 
