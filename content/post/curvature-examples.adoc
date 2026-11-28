@@ -60,7 +60,7 @@ Suggestions are welcome.
 
 
 
-= Algebraic curvature tensors
+== Algebraic curvature tensors
 
 
 
@@ -101,7 +101,7 @@ polynomials in \( v_j \) over the sphere. (The reader who wants to try their
 hand at this can see Folland's paper on integrating polynomials over spheres for the last part.)
 
 
-= Examples of non-dominance in dimension two
+== Examples of non-dominance in dimension two
 
 Let's define
 \begin{align*}
@@ -171,9 +171,9 @@ a & c
 After a change of coordinates, we can assume that \( H(0) = I_2 \).
 Assuming \( h \) is Kähler we can also arrange that \( \partial H(0) = 0 \).
 Then the matrix of the curvature tensor in the basis
-\( (\partial / \partial z \otimes \partial / \partial z, 
+\( (\partial / \partial z \otimes \partial / \partial z,
 \partial / \partial z \otimes \partial / \partial w,
-\partial / \partial w \otimes \partial / \partial z, 
+\partial / \partial w \otimes \partial / \partial z,
 \partial / \partial w \otimes \partial / \partial w) \)
 is
 \[
@@ -425,8 +425,8 @@ Otherwise this direction is also covered by the \( r \not\to H \) one.
 Let \( x = y = 2 \) and \( z = -1 \).
 Then
 \[
-R(\xi, \overline{\xi}, \xi, \overline{\xi}) 
-\geq 2 |u|^4 + 2 |v|^4 - 2 |u|^2 |v|^2 
+R(\xi, \overline{\xi}, \xi, \overline{\xi})
+\geq 2 |u|^4 + 2 |v|^4 - 2 |u|^2 |v|^2
 = |u|^4 + |v|^4 + { ( {|u|^2} - {|v|^2} ) }^2
 > 0
 \]
